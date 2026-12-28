@@ -483,11 +483,11 @@ h3 {
     margin-bottom: 3px
 }
 
-.material {
+.materials > details {
     border-top: 1px solid var(--line)
 }
 
-.material:last-child {
+.materials > details:last-child {
     border-bottom: 1px solid var(--line)
 }
 
@@ -532,8 +532,45 @@ summary small {
     font-weight: 300
 }
 
-.material[open] .plus {
+.materials > details[open] .plus {
     transform: rotate(45deg)
+}
+
+#academic-projects {
+    padding-top: 0
+}
+
+.lab-overview {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    gap: 12px 32px;
+    margin: 0;
+    padding: 0 12px 28px 56px
+}
+
+.lab-overview dt {
+    color: var(--accent);
+    font-weight: 500
+}
+
+.lab-overview dd {
+    margin: 0;
+    color: var(--muted)
+}
+
+.lab-plot {
+    max-width: 760px;
+    margin: 0 auto 28px;
+    color: var(--muted);
+    font-size: 14px
+}
+
+.lab-plot img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+    border-radius: 8px
 }
 
 .document {
@@ -593,7 +630,58 @@ iframe {
     font-weight: 500
 }
 
+.side-project {
+    border-top: 1px solid var(--line);
+    padding-top: 32px
+}
+
+.project-intro {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 32px;
+    margin-bottom: 32px
+}
+
+.project-intro h3 {
+    font-size: 24px;
+    margin-bottom: 6px
+}
+
+.project-intro p {
+    margin-bottom: 0
+}
+
+.project-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px
+}
+
+.project-gallery a {
+    font-size: 14px;
+    color: var(--muted)
+}
+
+.project-gallery img {
+    display: block;
+    width: 100%;
+    height: auto;
+    /* Keep the Altium toolbar outside the preview. */
+    aspect-ratio: 2 / 1;
+    object-fit: cover;
+    object-position: center 60%;
+    margin-bottom: 10px;
+    border-radius: 8px
+}
+
+.project-gallery span,
+.project-gallery a:hover,
+.project-gallery a:focus-visible {
+    color: var(--accent)
+}
+
 .contact {
+    border-top: 1px solid var(--line);
     padding-top: 100px;
     padding-bottom: 100px
 }
@@ -643,11 +731,12 @@ iframe {
 
 @media(max-width:1000px) {
     .header {
-        padding: 0 28px
+        padding: 0 28px;
+        gap: 16px
     }
 
     nav {
-        gap: 16px
+        gap: 12px
     }
 
     .wrap {
@@ -833,6 +922,26 @@ iframe {
 
     .materials-heading>p {
         margin-top: 20px
+    }
+
+    .lab-overview {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 4px;
+        padding-inline: 0
+    }
+
+    .lab-overview dd + dt {
+        margin-top: 12px
+    }
+
+    .project-intro,
+    .project-gallery {
+        grid-template-columns: minmax(0, 1fr)
+    }
+
+    .project-intro {
+        gap: 16px;
+        margin-bottom: 24px
     }
 
     summary {

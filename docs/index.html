@@ -17,8 +17,8 @@
     <header class="header"><a class="brand" href="#hero">GZ<span> / </span>Georgia Zachou</a><button class="menu-toggle"
             aria-expanded="false" aria-controls="navigation">Menu</button>
         <nav id="navigation" aria-label="Main navigation"><a href="#about">About</a><a href="#research">Research</a><a
-                href="#resume">Experience</a><a href="#Material">Materials</a><a href="mailto:georgiazachou9@gmail.com"
-                class="nav-contact">Get in touch ↗</a></nav>
+                href="#resume">Experience</a><a href="#Material">Materials</a><a href="#side-projects">Side projects</a>
+            <a href="mailto:georgiazachou9@gmail.com" class="nav-contact">Get in touch ↗</a></nav>
     </header>
     <main id="main">
         <section id="hero" class="hero wrap">
@@ -315,10 +315,117 @@
                 </details>
             </div>
         </section>
+        <section id="academic-projects" class="wrap section">
+            <div class="section-heading materials-heading">
+                <div>
+                    <p class="eyebrow">06 / ACADEMIC PROJECTS</p>
+                    <h2>Selected <em>academic projects</em></h2>
+                </div>
+                <p>Group projects from my MSc in Astrophysics.<br>Click a project to read more.</p>
+            </div>
+            <div class="materials">
+                <!-- To add your own contribution, fill in the commented row in each lab and uncomment it. -->
+                <details name="academic-labs">
+                    <summary>
+                        <span class="number">01</span>
+                        <span><strong>Strong gravitational lensing by Cl0024+1654</strong>
+                            <small>Astrophysical Lab · LMU Munich · April 2026</small></span>
+                        <span class="plus" aria-hidden="true">+</span>
+                    </summary>
+                    <dl class="lab-overview">
+                        <dt>Objective</dt>
+                        <dd>We studied how five images of the same background galaxy can help us trace the mass
+                            distribution of the galaxy cluster Cl0024+1654.</dd>
+                        <dt>Methods and tools</dt>
+                        <dd>We measured the image positions in Hubble observations using SkyCat. We then fitted a
+                            smooth elliptical lens model and repeated the fit after adding the masses of two
+                            galaxies near the centre of the cluster.</dd>
+                        <!--
+                        <dt>My contribution</dt>
+                        <dd>I [describe your part in the image analysis or lens modelling].</dd>
+                        -->
+                        <dt>Main result</dt>
+                        <dd>The smooth model stretched one of the images into a long arc. Including the two galaxies
+                            brought its shape much closer to what we saw in the Hubble image.</dd>
+                    </dl>
+                    <!-- Optional plot. Save lab-1.png in assets/img, then uncomment the figure below. -->
+                    <!--
+                    <figure class="lab-plot">
+                        <img src="assets/img/lab-1.png" alt="[Describe the plot and its main trend]" loading="lazy">
+                        <figcaption>[What does the plot tell us about the question?]</figcaption>
+                    </figure>
+                    -->
+                </details>
+                <details name="academic-labs">
+                    <summary>
+                        <span class="number">02</span>
+                        <span><strong>Galaxy clusters and mock catalogues</strong>
+                            <small>Astrophysical Lab · LMU Munich · June 2026</small></span>
+                        <span class="plus" aria-hidden="true">+</span>
+                    </summary>
+                    <dl class="lab-overview">
+                        <dt>Objective</dt>
+                        <dd>We wanted to see how well we could reproduce the galaxy clusters detected by the
+                            South Pole Telescope, starting from the matter power spectrum.</dd>
+                        <dt>Methods and tools</dt>
+                        <dd>We computed the matter power spectrum with CAMB and used it to calculate the Tinker halo
+                            mass function. After comparing it with the TNG300-1-Dark simulation, we generated a mock
+                            cluster catalogue using Poisson sampling and modelled the scatter in the observed signal.</dd>
+                        <!--
+                        <dt>My contribution</dt>
+                        <dd>I [describe your part in the modelling or catalogue comparison].</dd>
+                        -->
+                        <dt>Main result</dt>
+                        <dd>Our mock catalogue reproduced the relation between cluster mass and detection significance
+                            seen in the SPTpol 500d survey, although we found more high-significance detections
+                            in the mock sample.</dd>
+                    </dl>
+                    <!-- Optional plot. Save lab-2.png in assets/img, then uncomment the figure below. -->
+                    <!--
+                    <figure class="lab-plot">
+                        <img src="assets/img/lab-2.png" alt="[Describe the relationship between the variables]" loading="lazy">
+                        <figcaption>[Which trend should the reader notice?]</figcaption>
+                    </figure>
+                    -->
+                </details>
+                <details name="academic-labs">
+                    <summary>
+                        <span class="number">03</span>
+                        <span><strong>Weak lensing and cosmic shear correlations</strong>
+                            <small>Astrophysical Lab · LMU Munich · June 2026</small></span>
+                        <span class="plus" aria-hidden="true">+</span>
+                    </summary>
+                    <dl class="lab-overview">
+                        <dt>Objective</dt>
+                        <dd>We studied how the correlation between weak lensing distortions changes with angular
+                            separation and source redshift.</dd>
+                        <dt>Methods and tools</dt>
+                        <dd>We used CLASS to compute the non-linear matter power spectrum and derived the two shear
+                            correlation functions, ξ<sub>+</sub> and ξ<sub>−</sub>. We then used healpy and TreeCorr
+                            to measure them in 100 non-overlapping patches of simulated sky at two source redshifts.</dd>
+                        <!--
+                        <dt>My contribution</dt>
+                        <dd>I [describe your part in the theoretical predictions or shear measurements].</dd>
+                        -->
+                        <dt>Main result</dt>
+                        <dd>At both redshifts, the average measurements followed our predictions over most angular
+                            scales. We saw the largest differences at small separations for ξ<sub>−</sub> and at large
+                            separations for ξ<sub>+</sub>.</dd>
+                    </dl>
+                    <!-- Optional plot. Save lab-3.png in assets/img, then uncomment the figure below. -->
+                    <!--
+                    <figure class="lab-plot">
+                        <img src="assets/img/lab-3.png" alt="[Describe the data and the model shown]" loading="lazy">
+                        <figcaption>[How closely do the predictions match the measurements?]</figcaption>
+                    </figure>
+                    -->
+                </details>
+            </div>
+        </section>
         <section id="More" class="section panel">
             <div class="wrap">
                 <div class="section-heading">
-                    <p class="eyebrow">06 / ACTIVITIES & AWARDS</p>
+                    <p class="eyebrow">07 / ACTIVITIES & AWARDS</p>
                     <h2>Activities & <em>awards</em></h2>
                 </div>
                 <div class="extras-grid">
@@ -326,8 +433,8 @@
                         <h3>Engineering teams</h3>
                         <p><strong><a class="activity-link" href="https://tufast-eco.de/" target="_blank"
                                     rel="noopener noreferrer">TUfast eco team, TUM</a></strong><br><span
-                                class="date">NOV 2025 — PRESENT</span><br>Inverter controller PCB design for a solar
-                            racing car, with Altium, LTspice, and STM32CubeMX.</p>
+                                class="date">NOV 2025 — PRESENT</span><br>Power electronics team member working on the
+                            <a class="activity-link" href="#side-projects">inverter controller PCB</a> for a solar racing car.</p>
                         <p><strong><a class="activity-link" href="https://whitenoisentua.gr/cronos.html" target="_blank"
                                     rel="noopener noreferrer">White Noise Rocketry, NTUA</a></strong><br><span
                                 class="date">JAN — OCT 2022</span><br>Payload PCBs, sensor interfaces, and low-level
@@ -372,6 +479,36 @@
                     </article>
                 </div>
             </div>
+        </section>
+        <section id="side-projects" class="wrap section">
+            <div class="section-heading">
+                <p class="eyebrow">08 / SIDE PROJECTS</p>
+                <h2>Side <em>projects</em></h2>
+            </div>
+            <article class="side-project">
+                <div class="project-intro">
+                    <div>
+                        <h3>Inverter controller PCB</h3>
+                        <span class="date">NOV 2025 — PRESENT</span>
+                    </div>
+                    <p>As part of the <a class="inline-link" href="https://tufast-eco.de/" target="_blank"
+                            rel="noopener noreferrer">TUfast eco team</a> at TUM, I’m redesigning the inverter
+                        controller board for our solar racing car. I use Altium Designer for the PCB layout,
+                        LTspice to simulate the circuits and STM32CubeMX to configure the microcontroller.</p>
+                </div>
+                <div class="project-gallery">
+                    <a href="assets/img/PCB.png" target="_blank" rel="noopener">
+                        <img src="assets/img/PCB.png" width="1542" height="856" loading="lazy"
+                            alt="3D render of the green inverter controller board with the microcontroller near the centre.">
+                        3D board view <span aria-hidden="true">↗</span>
+                    </a>
+                    <a href="assets/img/PCB_2D.png" target="_blank" rel="noopener">
+                        <img src="assets/img/PCB_2D.png" width="1547" height="855" loading="lazy"
+                            alt="Altium layout showing component footprints and connections on the inverter controller PCB.">
+                        2D layout and connections <span aria-hidden="true">↗</span>
+                    </a>
+                </div>
+            </article>
         </section>
         <section id="contact" class="wrap contact">
             <p class="eyebrow">CONTACT</p>
